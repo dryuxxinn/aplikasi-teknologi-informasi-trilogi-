@@ -30,10 +30,10 @@ export const SINGROUP_DATA = {
   buildingImage: "/images/singroup/building.jpg",
   buildingAlt:
     "Gedung kantor pusat SINGROUP dengan arsitektur kaca dan batu kapur modern",
-  foundedYear: "[Tahun Berdiri]",
-  address: "[Alamat Kantor Pusat SINGROUP, Jakarta]",
-  email: "kontak@singroup.example",
-  phone: "[Nomor Telepon SINGROUP]",
+  foundedYear: "[2025]",
+  address: "[Cipinang, Jakarta]",
+  email: "company@bgasrdy.cloud",
+  phone: "[0008888888]",
   principles: [
     {
       title: "Arsitektur Modular & Mudah Dirawat",
